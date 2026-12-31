@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sorely Missed</title>
+<meta name="description" content="Raising the dead is easy. It’s the hundred steps afterwards. Ten necromancers, and somebody you’ve met before.">
+<meta property="og:title" content="Sorely Missed">
+<meta property="og:description" content="Raising the dead is easy. It’s the hundred steps afterwards. Ten necromancers, and somebody you’ve met before.">
+<meta property="og:image" content="https://lucineis.github.io/sorely-missed/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15121f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M10 3h12l5 8-5 18H10L5 11z' fill='%2315121f' stroke='%23b9a3cf' stroke-width='2'/><path d='M16 9c3 4 3 5 3 7a3 3 0 0 1-6 0c0-2 1-3 3-7z' fill='%23ffc36e'/></svg>">
+<link rel="preload" href="fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="hero" id="top">
+<picture><source srcset="img/hero-phone.jpg?v=1" media="(max-aspect-ratio:1/1)"><img class="bg" src="img/hero.jpg?v=1" alt=""></picture>
+<canvas id="boats" aria-hidden="true"></canvas>
+<a class="barlink" href="/" aria-label="Back to the bar: all of Luci’s series"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18c0 6-4 8-9 8S3 15 3 9zM12 17v5M8 22h8"/></svg>The bar</a>
+<div class="top"><h1>Sorely Missed</h1>
+<p>In Ossaly, waking the dead is a licensed trade. Bringing somebody all the way back is a hanging crime, and there’s a catch. Your heart will only beat while they’re near you.</p></div>
+<div class="low"><p>You’ve got a hundred steps.</p><a class="btn" href="#at-rufus">Start walking</a></div>
+</header>
+<main>
+<div id="walk"></div>
+<section class="edge" id="edge"><div class="wrap">
+<h2>That’s a hundred. Stop there.</h2>
+<p class="lead">One more and somebody’s heart goes. While you’re standing still, here’s everything else.</p>
+<h3>What are you in the mood for?</h3>
+<div class="moods" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div>
+<h3>Round the city</h3>
+<div class="map"><div class="sheet"><img src="img/map.jpg?v=2" alt="An old engraved map of Ossaly, a city of little islands with canals between them" width="1024" height="1536" loading="lazy"><div class="pins"></div></div><div class="place" aria-live="polite"></div></div>
+<h3>What they say in the Hung Jury</h3>
+<p>They all end up in Ma Quayle’s tavern, and they all talk about each other. Pick somebody, and hear what gets said when he’s at the bar.</p>
+<div class="bar" role="group" aria-label="Pick a man"></div><div class="talk" aria-live="polite"></div>
+</div></section>
+<section class="over" id="over"><div class="last-foot" aria-hidden="true"></div><div class="wrap">
+<p class="shh">A hundred and one.</p>
+<h2>Oh.</h2>
+<p class="lead">It’s gone very quiet. You’ve got about a minute.</p>
+<a class="btn back" href="#edge">Take one step back</a>
+<div class="doorway"></div>
+</div></section>
+<section class="end"><div class="wrap">
+<a class="tobar" href="https://lucineis.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18c0 6-4 8-9 8S3 15 3 9zM12 17v5M8 22h8"/></svg><span><b>Back to the bar</b>Luci’s other series are all on the shelf.</span></a>
+<footer><p>Sorely Missed is a series of roleplay stories by Luci. It’s all made up, and every man and every you in it is an adult. They’re funny, but they’re about death: there are graves, grief and murder in most of them, and a child who died a long time ago in Rufus’s.</p><p><a href="#top">Walk back to the start</a></p></footer>
+</div></section>
+</main>
+<div class="heart" aria-hidden="true"><svg viewBox="0 0 100 92"><path class="h" d="M50 88C18 64 4 46 4 27 4 13 15 4 27 4c10 0 18 6 23 15C55 10 63 4 73 4c12 0 23 9 23 23 0 19-14 37-46 61z"/></svg><b>0</b><i>steps</i></div>
+<dialog id="man" aria-labelledby="mname"></dialog>
+<script src="links.js?v=1"></script><script src="data.js?v=2"></script><script src="site.js?v=2"></script>
+</body></html>
