@@ -4,7 +4,7 @@ window.BOT_LINKS = {
   emeric: "", sylvain: "", tristan: "", rurik: "", evening: ""
 };
 // PICTURES: when a man's picture is in img/men/ (rufus.webp and rufus-face.webp), add his id here and the cloth comes off his frame.
-window.PICS = ["rufus", "hadrian", "valerian", "dominic", "anselm"];
+window.PICS = ["rufus", "hadrian", "valerian", "dominic", "anselm", "hugo"];
 // BANNERS: the same thing for the moving banners in img/banners/ (rufus.webp).
 window.BANNERS = [];
 // PLACES: when a place has a painting in img/places/ (palace.jpg), add its id here.
